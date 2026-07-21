@@ -186,6 +186,21 @@ footer address a {
 footer address a:hover {
     color: #e7b204;
 }
+.footer-credit {
+    flex-basis: 100%;
+    background-color: #0b5586;
+    border-top: #0898f8 1px solid;
+    border-radius: 6px;
+    box-sizing: border-box;
+    margin-top: 20px;
+    padding: 16px;
+    font-size: 16px;
+    text-align: center;
+}
+.footer-credit p {
+    margin: 0;
+
+}
 
 @media (max-width: 600px) {
     nav ul {
