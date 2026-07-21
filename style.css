@@ -133,6 +133,16 @@ footer a {
 footer a:hover {
     color: #6cacd3;
 }
+footer section {
+    flex: 1;
+    min-width: 220px;
+    box-sizing: border-box;
+}
+.footer-icon {
+    display: block;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
 
 @media (max-width: 600px) {
     nav ul {
@@ -154,6 +164,6 @@ footer a:hover {
     }
 
     footer section {
-        width: 100%;
+        flex: 1 1 100%;
     }
 }
