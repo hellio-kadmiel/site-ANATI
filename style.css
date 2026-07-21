@@ -2,6 +2,7 @@ body {
     margin: 0;
     font-family: "Times New Roman", serif;
     background-color: #c2e1fd;
+    font-size: 20px;
 }
 
 header {
@@ -11,6 +12,37 @@ header {
     text-align: center;
 }
 
+.hero {
+    background-image: url('img/banner.jpg');
+    background-size: cover;
+    background-position: center 35%;
+    min-height: 320px;
+    display:flex;
+    align-items: flex-end;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 24px;
+    box-sizing: border-box;
+   
+}
+.hero-content {
+    background-color: rgba(0, 0, 0, 0.6);
+    max-width: 700px;
+    padding: 16px 24px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.hero-content h2 {
+    font-size: 28px;
+    margin: 0 0 12px;
+}
+.hero-content p {
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 0;
+}
 /* Menu de navegação */
 nav ul {
     list-style-type: none;
@@ -92,7 +124,7 @@ main section a:hover {
 main p {
     line-height: 1.6;
     color: #333;
-    font-size: 17px;
+    font-size: 20px;
 }
 
 blockquote {
@@ -142,6 +174,17 @@ footer section {
     display: block;
     font-size: 28px;
     margin-bottom: 8px;
+}
+ footer address {
+    font-style: normal;
+    line-height: 1.6;
+}
+footer address a {
+    cursor: pointer;
+}
+
+footer address a:hover {
+    color: #e7b204;
 }
 
 @media (max-width: 600px) {
