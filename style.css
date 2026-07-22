@@ -254,6 +254,58 @@ footer address a:hover {
 
 }
 
+/* --------- folha 2 - atividades */
+
+.atividade-card img{
+width: 100%;
+height: 230px;
+object-fit: cover;
+object-position: center;
+display: block;
+border-radius: 8px 8px 0 0; 
+
+
+}
+.atividade-imagem-placeholder {
+    height: 230px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #c2e1fd, #eaf5fd);
+    color: #1f5f8b;
+    border-radius: 8px 8px 0 0;
+}
+
+.atividade-imagem-placeholder span {
+    font-size: 55px;
+}
+
+.atividade-imagem-placeholder p {
+    margin: 8px 0 0;
+    font-weight: bold;
+}
+.atividades-grid {
+background-color: transparent;
+border: none;
+border-radius: 0;
+padding: 0;
+display: grid;
+grid-template-columns: 1fr;
+gap: 20px;
+}
+.atividade-card{
+
+background-color: white;
+border: 1px solid #1f5f8b;
+border-radius: 8px;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.10);
+overflow: hidden;
+}
+.atividade-conteudo{
+padding: 20px;
+}
+
 @media (max-width: 600px) {
     nav ul {
         flex-direction: column;
