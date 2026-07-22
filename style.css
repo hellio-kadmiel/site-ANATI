@@ -126,23 +126,43 @@ main p {
     color: #333;
     font-size: 20px;
 }
+.depoimento-intro {
+font-size: 24px;
+font-weight: bold;
+line-height: 1.5;
 
-blockquote {
-    border-left: 4px solid #1f5f8b;
-    background-color: #e6f2fb;
-    padding: 16px;
-    margin: 0;
-    font-style: italic;
-    border-radius: 4px;
+}
+.instagram-video{
+
+
+    display: flex;
+    justify-content: center;
 }
 
-blockquote cite {
-    display: block;
-    margin-top: 8px;
-    text-align: right;
-    font-style: normal;
-    font-weight: bold;
+.instagram-video iframe{
+width: 100%;
+max-width: 400px;
+aspect-ratio: 400 / 710; 
+height: auto;
+border: 0;
 }
+.depoimento-autor {
+
+margin-top: 12px;
+text-align: center;
+font-weight: bold;
+}
+.depoimento-section{
+background-color: #ecf4ff;
+border-top: 5px solid  #1f5f8b;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+text-align: center;
+padding: 25px;
+
+
+
+}
+
 
 footer {
     display: flex;
@@ -255,5 +275,8 @@ footer address a:hover {
 
     footer section {
         flex: 1 1 100%;
+    }
+    .depoimento-section{
+        padding: 16px;
     }
 }
