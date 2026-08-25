@@ -10,6 +10,8 @@ header {
     color: white;
     padding: 20px;
     text-align: center;
+    font-size: 24px;
+    font-weight: bold;
 }
 
 .hero {
@@ -463,6 +465,47 @@ border-radius: 6px;
 box-sizing: border-box;
 font-family: inherit;
 }
+
+
+
+
+/* --- Página Fundo do Idoso --- */
+
+.documentos-fundo {
+  background-color: transparent;
+  border: none;
+  padding: 0;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(2, 1fr);
+}
+.documento-card:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.documento-card {
+  background-color: white;
+  border: 1px solid #a4d9fd;
+  border-radius: 8px;
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column; 
+}
+.documento-card h3 {
+    margin-top: 0;
+    margin-bottom: 12px;
+  color: #1f5f8b;
+}
+.documento-card p {
+    margin-bottom: 5px;
+}
+
+.documento-card a {
+margin-top: auto;
+
+}
 #form-whatsapp input:focus,
 #form-whatsapp select:focus,
 #form-whatsapp textarea:focus {
@@ -534,5 +577,9 @@ font-family: inherit;
 .contato-opcoes {
     grid-template-columns: 1fr;
 }
+.documentos-fundo {
+    grid-template-columns: 1fr;
 
 }
+
+  }
